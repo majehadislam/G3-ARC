@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+
+    }
+
+    body {
+        width: 1400px;
+        /* border: 2px solid black; */
+        margin: 0 auto;
+
+
+    }
+
+    .navcontainer {
+        display: flex;
+        justify-content: space-between;
+        text-decoration: none;
+        padding: 10px 30px;
+    }
+
+    .navlink {
+        display: flex;
+        list-style: none;
+        gap: 20px;
+        align-items: center;
+    }
+
+    .navlink a {
+        text-decoration: none;
+        color: black;
+    }
+
+    .text1 {
+        font-size: 50px;
+        text-align: center;
+        margin-top: 50px;
+        font-family: monospace;
+        font-weight: bold;
+    }
+
+    .text2 {
+        font-size: 20px;
+        text-align: center;
+        margin-top: 25px;
+        font-family: monospace;
+
+    }
+
+    #g3section {
+        width: 100%;
+        /* border: 2px solid rgb(177, 53, 53); */
+    }
+
+    #g3button {
+        display: block;
+        margin: 30px auto;
+        padding: 10px 20px;
+        font-size: 18px;
+        background-color: rgb(224, 123, 22);
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    .g3image {
+        display: block;
+        margin-top: 20px;
+        object-fit: cover;
+        margin-left: auto;
+        margin-right: auto;
+        height: auto;
+    }
+
+    .g3container {
+        background-color: rgb(244, 241, 237);
+        height: 1050px;
+    }
+
+    .gridcontainer {
+        width: 100%;
+        height: 900px;
+        /* border: 2px solid black; */
+        margin-top: 50px;
+        display: flex;
+    }
+    #grid-img {
+        display: grid;
+        width: 740px;
+        height: 80%;
+        /* border: 2px solid red; */
+        grid-template-columns: repeat(12, 1fr);
+        grid-template-rows: repeat(2, 365px);
+        margin-top: 5.5%;
+        justify-content: space-between;
+
+
+    }
+    #img-1 {
+        grid-column:span 6;
+        margin-top: 10px;
+        margin-left: auto;
+        margin-right: auto;
+
+    }
+    #img-2 {
+        grid-column:span 6;
+        margin-top: 10px;
+        margin-left: auto;
+        margin-right: 20px;
+       
+    }
+    #img-3 {
+        grid-column: span 6;
+        margin-top: 10px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    #img-4 {
+        grid-column: span 6;
+        margin-top: 10px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .gridtext {
+        width: 600px;
+        height: 80%;
+        /* border: 2px solid blue; */
+        margin: auto auto;
+        padding-top: 200px;
+       padding-left: 30px;
+       font-size: 20px;
+       font-family: monospace;
+    }
+    #text-par {
+        margin-top: 20px;
+        font-size: 15px;
+    }
+     #gridbutton {
+        display: block;
+        margin-top: 20px;
+        padding: 10px 20px;
+        font-size: 18px;
+        background-color: rgb(224, 123, 22);
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+    .page-3 {
+        width: 100%;
+        height: 900px;
+        margin-top: 0px;
+        /* border: 2px solid black; */
+        display: flex;
+    }
+    .page-3text{
+        width: 50%;
+        height: 100%;
+        /* border: 2px solid red; */
+        margin: 0 30px;
+    }
+    #text1 {
+        font-size: 40px;
+        margin-top: 50px;
+        font-family: monospace;
+        margin-left: 20px;
+        border-left: 5px solid orange;
+        padding-left: 20px;
+        font-weight: bold;
+    }
+    #text2 {
+        font-size: 12px;
+        margin-top: 20px;
+        font-family: monospace;
+        margin-left: 20px;
+    }
+    .class1, .class2, .class3, .class4 {
+        width: 90%;
+        height: 150px;
+        /* border: 2px solid black; */
+        margin-top: 20px;
+        margin-left: 20px;
+        border-radius: 5px;
+        box-shadow: 5px 5px 5px rgb(197, 198, 199);
+        
+    }
+    #id1, #id3, #id5, #id7 {
+        font-size: 20px;
+        margin-top: 20px;
+        font-family: monospace;
+        font-weight: bold;
+    }
+    #id2, #id4, #id6, #id8 {
+        font-size: 12px;
+        margin-top: 20px;
+        font-family: monospace;
+    }
+    .page-3image {
+        width: 30%;
+        height: 70%;
+        /* border: 2px solid blue; */
+        margin-left: 80px;
+        margin-top: 20px;
+        position: relative;
+        border-radius: 5px;
+        img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        
+    }
+    #experience {
+        width: 300px;
+        height: 150px;
+        position: absolute;
+        top: 85%;
+        right: 50%;
+        padding: 10px 20px;
+        padding-top: 10px;
+        line-height: 30px;
+        font-size: 30px;
+        background-color: rgb(224, 123, 22);
+        color: white;
+        border-radius: 5px;
+        cursor: pointer;
+        text-align: center;
+        border: none; 
+    }
+    .page-4 {
+        width: 100%;
+        height: 700px;
+        margin-top: 30px;
+        /* border: 2px solid black; */
+    }
+    #page4text1 {
+        font-size: 40px;
+        margin-top: 20px;
+        margin-left: 30px;
+        font-family: monospace;
+        font-weight: bold;
+    }
+    #page4text2 {
+        font-size: 15px;
+        margin-top: 20px;
+        margin-left: 30px;
+        font-family: monospace;
+    }
+    .page4grid {
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+        grid-template-rows: 200px;
+        width: 90%;
+        gap: 90px;
+        margin-top: 20px;
+        margin-left: 30px;
+        
+      
+    }
+
+    #page4grid1 {
+        grid-column: span 3;
+        border: 2px solid rgb(224, 123, 22);
+        border-radius: 5px;
+        img{
+           padding-top: 20px;
+           padding-left: 98px;
+              
+        }
+        #number1 {
+            font-size: 40px;
+            text-align: center;
+            font-family: monospace;
+            font-weight: bold;
+        }
+        #gridtext1 {
+            font-size: 20px;
+            text-align: center;
+            font-family: monospace;
+            margin-top: 10px;
+        }
+    }
+    #page4grid2 {
+        grid-column: span 3;
+        border: 2px solid rgb(224, 123, 22);
+        border-radius: 5px;
+         img{
+           padding-top: 20px;
+           padding-left: 98px;
+              
+        }
+        #number2 {
+            font-size: 40px;
+            text-align: center;
+            font-family: monospace;
+            font-weight: bold;
+        }
+        #gridtext2 {
+            font-size: 20px;
+            text-align: center;
+            font-family: monospace;
+            margin-top: 10px;
+        }
+    }
+    #page4grid3 {
+        grid-column: span 3;
+        border: 2px solid rgb(224, 123, 22);
+        border-radius: 5px;
+         img{
+           padding-top: 20px;
+           padding-left: 98px;
+              
+        }
+        #number3 {
+            font-size: 40px;
+            text-align: center;
+            font-family: monospace;
+            font-weight: bold;
+        }
+        #gridtext3 {
+            font-size: 20px;
+            text-align: center;
+            font-family: monospace;
+            margin-top: 10px;
+        }
+    }
+    #page4grid4 {
+        grid-column: span 3;
+        border: 2px solid rgb(224, 123, 22);
+        border-radius: 5px;
+         img{
+           padding-top: 20px;
+           padding-left: 98px;
+              
+        }
+        #number4 {
+            font-size: 40px;
+            text-align: center;
+            font-family: monospace;
+            font-weight: bold;
+        }
+        #gridtext4 {
+            font-size: 20px;
+            text-align: center;
+            font-family: monospace;
+            margin-top: 10px;
+        }
+    }
+    .page4text3 {
+        font-size: 40px;
+        text-align: center;
+        margin-top: 70px;
+        font-family: monospace;
+        font-weight: bold;
+    }
+    .page4text4 {
+        font-size: 15px;
+        text-align: center;
+        margin-top: 20px;
+        font-family: monospace;
+    }
+    .sponsors-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 70px;
+        margin-top: 40px;
+    }
+
+
+</style>
+
+<body>
+    <header class="g3container">
+        <nav class="navcontainer">
+            <h1>G3 Architects</h1>
+            <ul class="navlink">
+                <li><a href="Home">Home</a></li>
+                <li><a href="About">About</a></li>
+                <li><a href="Contact Us">Services</a></li>
+                <li><a href="Login">Projects</a></li>
+            </ul>
+        </nav>
+        <section id="g3section">
+            <div>
+                <h1 class="text1">Brand New Group Of <br> Architects</h1>
+                <p class="text2">There are many variations of passages of Lorem ipsum available, but the majority have
+                    suffered
+                    alteration <br> in some form, by injected humour, or randomised words which don't look even</p>
+                <button id="g3button">Explore More</button>
+            </div>
+            <img class="g3image" src="./banner.png" alt="" width="90%">
+        </section>
+    </header>
+    <div class="gridcontainer">
+        <div id="grid-img">
+            <div id="img-1"><img src="./team1.png" alt=""></div>
+            <div id="img-2"><img src="./team2.png" alt=""></div>
+            <div id="img-3"><img src="./team3.png" alt=""></div>
+            <div id="img-4"><img src="./team4.png" alt=""></div>
+        </div>
+        <div class="gridtext">
+            <div>
+                <h2><span style="color: rgb(138, 136, 136);">Quick List</span> of our <br> <span style="color: #ff6600;">features</span></h2>
+            </div>
+            <p id="text-par">There are many variations of passages of Lorem Ipsum available,<br> but the majority have suffered alteration in some form, by injected <br> humour, or randomised words which don't look even</p>
+            <button id="gridbutton">Explore More</button>
+        </div>
+    </div>
+    <div class="page-3">
+        <div class="page-3text">
+            <h2 id="text1">Features you will <br>love & enjoy</h2>
+            <p id="text2">There are many variations of passages of Lorem Ipsum available, but the majority have suffered <br> alteration in some form, by injected humour, or randomised words which don't look even</p>
+            <div class="class1">
+                <h3 id="id1">Dextop & Mobile Version</h3>
+                <p id="id2">There are many variations of passages of Lorem Ipsum available, but the majority have <br> suffered alteration in some form, by injected humour, or randomised.........</p>
+            </div>
+            <div class="class2">
+                <h3 id="id3">Dextop & Mobile Version</h3>
+                <p id="id4">There are many variations of passages of Lorem Ipsum available, but the majority have <br> suffered alteration in some form, by injected humour, or randomised.........</p>
+            </div>
+            <div class="class3">
+                <h3 id="id5">Dextop & Mobile Version</h3>
+                <p id="id6">There are many variations of passages of Lorem Ipsum available, but the majority have <br> suffered alteration in some form, by injected humour, or randomised.........</p>
+            </div>
+            <div class="class4">
+                <h3 id="id7">Dextop & Mobile Version</h3>
+                <p id="id8">There are many variations of passages of Lorem Ipsum available, but the majority have <br> suffered alteration in some form, by injected humour, or randomised.........</p>
+            </div>
+        </div>
+        <div class="page-3image">
+            <img src="./architect.png" alt="" >
+            <button id="experience"> <span style="font-size:40px;">10+Years</span> <br> <span style="font-size: 15px;">Experience</span></button>
+
+        </div>
+    </div>
+    <div class="page-4">
+        <h2 id="page4text1" >Some Facts</h2>
+        <p id="page4text2">There are many variations of passages of Lorem Ipsum available, but <br>the majority have suffered alteration.</p>
+      <div class="page4grid">
+        <div id="page4grid1">
+            <img src="./ribon.png" alt="">
+            <h1 id="number1">54</h1>
+            <h3 id="gridtext1">Awards Winnings</h3>
+        </div>
+        <div id="page4grid2">
+             <img src="./projects.png" alt="">
+            <h1 id="number2">1458</h1>
+            <h3 id="gridtext2">Project Finished</h3>
+        </div>
+        <div id="page4grid3">
+            <img src="./customers.png" alt="">
+            <h1 id="number3">590</h1>
+            <h3 id="gridtext3">Clients Worked</h3>
+        </div>
+        <div id="page4grid4">
+            <img src="./email.png" alt="">
+            <h1 id="number4">22578</h1>
+            <h3 id="gridtext4">Email Send</h3>
+        </div>
+      </div>
+      <h1 class="page4text3">Our Sponsors</h1>
+      <p class="page4text4">There are many variations of passages of Lorem Ipsum available, but <br> the majority have suffered alteration.</p>
+      <div class="sponsors-container">
+        <img src="./spotify.png" alt="Sponsor 1">
+        <img src="./google.png" alt="Sponsor 2">
+        <img src="./amazon.png" alt="Sponsor 3">
+        <img src="./telerama.png" alt="Sponsor 4">
+         <img src="./figma.png" alt="Sponsor 4">
+      </div>
+    </div>
+
+</body>
+
+</html>
